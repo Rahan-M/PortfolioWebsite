@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import TargetCursor from "@/components/TargetCursor";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio | Creative Engineer & Full-Stack Developer",
+  title: "Rahan M | Software Engineer, Systems & ML Builder",
   description:
-    "Personal portfolio showcasing modern web applications, interactive experiments, and product engineering.",
+    "Portfolio of Rahan M — B.Tech CSE student at NIT Calicut, upcoming Microsoft intern, and freelance software developer & technical consultant.",
 };
 
 export default function RootLayout({
@@ -28,7 +29,13 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-[#FFFFFF] text-[#0B132B] selection:bg-[#5BC0BE]/25 selection:text-[#0B132B]">
+      <body className="min-h-full flex flex-col font-sans bg-background text-foreground selection:bg-teal/25 selection:text-navy">
+        <TargetCursor
+          targetSelector="a, button, .cursor-target"
+          spinDuration={2}
+          hideDefaultCursor
+          parallaxOn
+        />
         {children}
       </body>
     </html>

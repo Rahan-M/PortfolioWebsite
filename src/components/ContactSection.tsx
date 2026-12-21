@@ -8,20 +8,20 @@ export default function ContactSection() {
       <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
         <div className="inline-flex items-center gap-2 rounded-full bg-[#5BC0BE]/15 px-3.5 py-1 text-xs font-bold text-[#0B132B] mb-6 border border-[#5BC0BE]/30">
           <Mail className="h-3.5 w-3.5 text-[#3A506B]" />
-          Let&apos;s Build Together
+          Freelance &amp; Technical Consultation
         </div>
 
         <h2 className="text-3xl font-black tracking-tight text-[#0B132B] sm:text-5xl">
-          Have an idea or need an experienced engineer?
+          Let&apos;s build reliable software together
         </h2>
 
         <p className="mx-auto mt-4 max-w-2xl text-base text-[#1C2541]/85">
-          I am currently open to consulting, contract roles, and full-time senior engineering opportunities. Feel free to reach out anytime.
+          Currently accepting clients for freelance software development, full-stack product builds, and technical consultation. Reach out to discuss your project requirements.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
           <a
-            href="mailto:hello@example.com"
+            href="mailto:rahan10729@gmail.com"
             className="inline-flex items-center gap-2 rounded-full bg-[#0B132B] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-[#0B132B]/20 transition hover:bg-[#5BC0BE] hover:text-[#0B132B] hover:shadow-lg hover:shadow-[#5BC0BE]/25"
           >
             <Mail className="h-4 w-4" />

@@ -13,7 +13,7 @@ export default function SkillsSection() {
             Technical Stack &amp; Specialties
           </h2>
           <p className="mt-3 text-sm text-[#3A506B]">
-            Balancing architectural rigor on the back end with fluid, accessible interactions on the front end.
+            From low-level systems programming in C/C++ and Python to full-stack React/Next.js web applications and deep reinforcement learning.
           </p>
         </div>
 

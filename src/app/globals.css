@@ -1,13 +1,27 @@
 @import "tailwindcss";
 
 :root {
+  /* Portfolio Color Template */
   --background: #FFFFFF;
   --foreground: #0B132B;
+  --surface: #FFFFFF;
+  --navy: #0B132B;
+  --indigo: #1C2541;
+  --slate: #3A506B;
+  --teal: #5BC0BE;
+  --accent: #5BC0BE;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-navy: var(--navy);
+  --color-indigo: var(--indigo);
+  --color-slate: var(--slate);
+  --color-teal: var(--teal);
+  --color-accent: var(--accent);
+  --color-muted: var(--slate);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

@@ -10,7 +10,8 @@ export default function Navbar() {
           <span className="text-xs text-[#3A506B] font-mono hidden sm:inline-block">/ Software Engineer</span>
         </a>
 
-        <nav className="flex items-center gap-6 text-sm font-medium text-[#1C2541]">
+        <nav className="flex items-center gap-4 sm:gap-6 text-sm font-medium text-[#1C2541]">
+          <a href="#services" className="transition hover:text-[#5BC0BE]">Services</a>
           <a href="#projects" className="transition hover:text-[#5BC0BE]">Projects</a>
           <a href="#skills" className="transition hover:text-[#5BC0BE]">Skills</a>
           <a href="#about" className="transition hover:text-[#5BC0BE]">About</a>

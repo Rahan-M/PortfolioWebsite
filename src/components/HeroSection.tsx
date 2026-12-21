@@ -44,7 +44,7 @@ export default function HeroSection() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#5BC0BE] opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-[#5BC0BE]" />
           </span>
-          Available for select projects & collaborations
+          Incoming Software Engineering Intern @ Microsoft
         </div>
 
         <h1 className="text-4xl font-black tracking-tight text-[#0B132B] sm:text-6xl lg:text-7xl">
@@ -54,23 +54,23 @@ export default function HeroSection() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg text-[#1C2541] leading-relaxed font-normal lg:text-left">
-          I craft high-performance web applications, interactive generative interfaces, and robust systems architecture with modern React, TypeScript, and WebGL.
+          I design and build fast, modern websites, custom landing pages, and full-stack web applications—backed by deep systems and AI engineering. Currently accepting freelance web development and technical consultation clients.
         </p>
 
         {/* Action Buttons */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-4 lg:justify-start">
           <a
-            href="#projects"
+            href="#contact"
             className="inline-flex items-center gap-2 rounded-full bg-[#0B132B] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-[#0B132B]/15 transition hover:bg-[#5BC0BE] hover:text-[#0B132B] hover:shadow-lg hover:shadow-[#5BC0BE]/25"
           >
-            Explore Projects
+            Start a Project
             <ArrowRight className="h-4 w-4" />
           </a>
           <a
-            href="#contact"
+            href="#services"
             className="inline-flex items-center gap-2 rounded-full border border-[#1C2541]/20 bg-[#FFFFFF]/90 px-6 py-3 text-sm font-semibold text-[#0B132B] shadow-2xs backdrop-blur-sm transition hover:border-[#5BC0BE] hover:text-[#5BC0BE] hover:bg-[#FFFFFF]"
           >
-            Contact Me
+            Explore Services
           </a>
         </div>
       </div>
@@ -86,6 +86,7 @@ export default function HeroSection() {
             maskImage: "linear-gradient(to bottom, black 80%, rgba(0,0,0,0.8) 87%, rgba(0,0,0,0.3) 94%, transparent 100%)",
             WebkitMaskImage: "linear-gradient(to bottom, black 80%, rgba(0,0,0,0.8) 87%, rgba(0,0,0,0.3) 94%, transparent 100%)"
           }}
+          loading='eager'
         />
 
         {/* <div className="absolute bottom-0 left-0 w-full h-24 backdrop-blur-md [mask-image:linear-gradient(to_bottom,transparent,black)]" /> */}

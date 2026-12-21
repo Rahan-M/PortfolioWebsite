@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, Lock } from 'lucide-react';
 import { GithubIcon } from '@/components/Icons';
 import { projects } from '@/data/portfolio';
 
@@ -12,11 +12,11 @@ export default function ProjectsSection() {
             Selected Work
           </div>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0B132B] sm:text-4xl">
-            Featured Case Studies
+            Featured Projects
           </h2>
         </div>
         <p className="mt-4 md:mt-0 text-sm text-[#3A506B] max-w-md">
-          A cross-section of full-stack engineering, interactive shader experiments, and production applications.
+          A cross-section of production web platforms, distributed systems prototypes, and low-level OS and database engineering.
         </p>
       </div>
 
@@ -55,24 +55,37 @@ export default function ProjectsSection() {
             </div>
 
             <div className="mt-8 flex items-center justify-between border-t border-[#1C2541]/10 pt-5">
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B132B] hover:text-[#5BC0BE] transition-colors"
-              >
-                Live Preview
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A506B] hover:text-[#0B132B] transition-colors"
-              >
-                <GithubIcon className="h-3.5 w-3.5" />
-                Source Code
-              </a>
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B132B] hover:text-[#5BC0BE] transition-colors"
+                >
+                  {project.liveLabel ?? 'Live Preview'}
+                  <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              ) : (
+                <span className="inline-flex items-center text-xs font-medium text-[#3A506B]/75">
+                  No Live Preview
+                </span>
+              )}
+              {project.githubUrl ? (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A506B] hover:text-[#0B132B] transition-colors"
+                >
+                  <GithubIcon className="h-3.5 w-3.5" />
+                  Source Code
+                </a>
+              ) : project.privateRepo ? (
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A506B]/75">
+                  <Lock className="h-3.5 w-3.5" />
+                  Private Repository
+                </span>
+              ) : null}
             </div>
           </div>
         ))}

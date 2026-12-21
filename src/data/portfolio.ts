@@ -1,13 +1,33 @@
-import { Code2, Sparkles, Terminal, Layers, type LucideIcon } from 'lucide-react';
+import {
+  Code2,
+  Cpu,
+  Globe,
+  BrainCircuit,
+  LayoutTemplate,
+  Server,
+  Sparkles,
+  Compass,
+  type LucideIcon,
+} from 'lucide-react';
 
 export interface Project {
   title: string;
   category: string;
   description: string;
   tags: string[];
-  githubUrl: string;
-  liveUrl: string;
+  githubUrl?: string;
+  liveUrl?: string;
+  liveLabel?: string;
+  privateRepo?: boolean;
   stats: string;
+}
+
+export interface ServiceItem {
+  title: string;
+  tag: string;
+  icon: LucideIcon;
+  description: string;
+  deliverables: string[];
 }
 
 export interface SkillCategory {
@@ -18,66 +38,130 @@ export interface SkillCategory {
 
 export const projects: Project[] = [
   {
-    title: 'Aetheria Studio',
-    category: 'Creative Tech & WebGL',
+    title: 'Universal Link',
+    category: 'Applied ML & Real-Time Systems',
     description:
-      'Real-time generative visual canvas and audio-reactive synthesizer built with custom GLSL fragment shaders and Web Audio API.',
-    tags: ['Next.js', 'WebGL', 'TypeScript', 'Tailwind CSS', 'Web Audio'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
-    stats: '60 FPS Canvas',
+      'Peer-to-peer WebRTC video communication platform enabling live American Sign Language (ASL) gesture-to-text translation. Developed the AI/ML hand-sign recognition pipeline using MediaPipe hand tracking and a custom K-Nearest Neighbors (KNN) model—winning 3rd Prize at Code.INIT() 2026.',
+    tags: ['KNN Classifier', 'MediaPipe', 'WebRTC', 'Socket.IO', 'React 19', 'TypeScript'],
+    githubUrl: 'https://github.com/RunTime-Terrors-NITC/Universal-Link',
+    liveUrl: 'https://universal-link-frontend.onrender.com/',
+    liveLabel: 'Live Website',
+    stats: '3rd Prize · Code.INIT()',
   },
   {
-    title: 'Nova Protocol',
-    category: 'Fintech & Real-time Systems',
+    title: 'TEDxNITC',
+    category: 'Web Platform & Team Lead',
     description:
-      'High-throughput analytics dashboard tracking cross-chain liquidity metrics with sub-second WebSocket streams and optimistic UI caching.',
-    tags: ['React 19', 'Next.js', 'Turbopack', 'Tailwind', 'WebSockets'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
-    stats: '150k+ Daily Tx',
+      'Official live event website for TEDxNITC at NIT Calicut, built and shipped by an engineering team I led to showcase speakers, event schedule, and attendee registration.',
+      tags: ['Team Lead', 'Production Web', 'Event Platform', 'Responsive UI'],
+      liveUrl: 'https://tedxnitc.com/',
+      privateRepo: true,
+      liveLabel: 'Live Website',
+    stats: 'Live Event',
   },
   {
-    title: 'Pulse Workspace',
-    category: 'AI & Developer Experience',
+    title: 'BlockChain_Prototype',
+    category: 'Systems & Distributed Architecture',
     description:
-      'Local-first intelligent assistant featuring semantic vector search, offline document indexing, and low-latency streaming completions.',
-    tags: ['TypeScript', 'Node.js', 'Vector DB', 'Next.js', 'Tailwind'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
-    stats: '<80ms Latency',
+      'Decentralized P2P cryptocurrency blockchain simulation featuring gossip-based peer discovery, asyncio/WebSocket networking, and Proof of Work, Proof of Stake, and Proof of Authority consensus.',
+    tags: ['Python', 'Asyncio & WebSockets', 'Cryptography', 'IPFS', 'PoW / PoS / PoA'],
+    githubUrl: 'https://github.com/Rahan-M/BlockChain_Prototype',
+    stats: 'P2P Systems',
   },
   {
-    title: 'Chronos Design System',
-    category: 'Design Systems',
+    title: 'eXpOS (Experimental OS)',
+    category: 'Operating Systems',
     description:
-      'Accessible, token-driven component architecture with micro-interactions, theme tokens, and comprehensive WCAG AAA compliance.',
-    tags: ['React', 'Accessibility', 'Figma Tokens', 'Tailwind CSS'],
-    githubUrl: 'https://github.com',
-    liveUrl: 'https://example.com',
-    stats: '40+ Components',
+      'Multi-programming operating system simulation built from scratch on the XSM hardware architecture, supporting virtual memory, paging, process syscalls, semaphores, and the eXpFS file system.',
+    tags: ['SPL & ExpL', 'XSM Architecture', 'Virtual Memory', 'eXpFS', 'Multiprogramming'],
+    githubUrl: 'https://github.com/Rahan-M/EXPOS',
+    liveUrl: 'https://exposnitc.github.io/',
+    liveLabel: 'Documentation',
+    stats: 'OS Kernel',
+  },
+  {
+    title: 'NITCbase',
+    category: 'Database Internals',
+    description:
+      'Eight-layer relational database management system (RDBMS) simulation in C++ implementing disk buffering, B+ Tree indexing, relation caching, relational algebra queries, and a SQL-like CLI.',
+    tags: ['C++', 'B+ Tree Indexing', 'Buffer Manager', 'Relational Algebra', '8-Layer RDBMS'],
+    githubUrl: 'https://github.com/Rahan-M/NITCBASE',
+    liveUrl: 'https://nitcbase.github.io/',
+    liveLabel: 'Documentation',
+    stats: '8-Layer RDBMS',
   },
 ];
 
 export const skills: SkillCategory[] = [
   {
-    title: 'Frontend Engineering',
+    title: 'Languages & Tooling',
     icon: Code2,
-    skills: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'State Machines'],
+    skills: ['C & C++', 'Python', 'TypeScript & JavaScript', 'SQL', 'Git'],
   },
   {
-    title: 'Graphics & Creative Tech',
+    title: 'Web Development',
+    icon: Globe,
+    skills: ['React', 'Next.js', 'MERN Stack', 'Tailwind CSS', 'WebRTC'],
+  },
+  {
+    title: 'Systems & Core CS',
+    icon: Cpu,
+    skills: ['Data Structures & Algorithms', 'Operating Systems', 'DBMS Internals', 'Distributed Systems', 'Blockchain Networking'],
+  },
+  {
+    title: 'Machine Learning & AI',
+    icon: BrainCircuit,
+    skills: ['Neural Networks', 'CNNs', 'K-Nearest Neighbors (KNN)', 'Reinforcement Learning (D3QN)', 'RAG & MediaPipe'],
+  },
+];
+
+export const services: ServiceItem[] = [
+  {
+    title: 'Custom Websites & Landing Pages',
+    tag: 'Web Design & Frontend',
+    icon: LayoutTemplate,
+    description:
+      'High-converting marketing sites, founder portfolios, and event platforms built with Next.js, React, and Tailwind CSS—designed to look sharp and load fast.',
+    deliverables: [
+      'Responsive UI tailored to your brand',
+      'Fast page loads & SEO-ready markup',
+      'Interactive motion & modern WebGL polish',
+    ],
+  },
+  {
+    title: 'Full-Stack Web Applications',
+    tag: 'End-to-End Product',
+    icon: Server,
+    description:
+      'Production-ready web apps, internal tools, and SaaS MVPs engineered from database schema to user interface with TypeScript, Next.js, or the MERN stack.',
+    deliverables: [
+      'Authentication, dashboards & admin workflows',
+      'Clean REST APIs & relational/NoSQL databases',
+      'Maintainable, type-safe architecture',
+    ],
+  },
+  {
+    title: 'AI & Real-Time Integrations',
+    tag: 'Applied ML & Live Media',
     icon: Sparkles,
-    skills: ['WebGL 2.0', 'GLSL Shaders', 'Three.js', 'Canvas API', 'Framer Motion'],
+    description:
+      'Practical AI capabilities embedded directly into your web product—from document-grounded RAG chatbots to real-time WebRTC and computer vision features.',
+    deliverables: [
+      'Custom RAG chatbots over docs & knowledge bases',
+      'Low-latency WebSockets & WebRTC streams',
+      'Applied ML models & inference pipelines',
+    ],
   },
   {
-    title: 'Backend & Architecture',
-    icon: Terminal,
-    skills: ['Node.js', 'PostgreSQL', 'REST & GraphQL', 'WebSockets', 'Edge Runtimes'],
-  },
-  {
-    title: 'Design & Foundations',
-    icon: Layers,
-    skills: ['Design Systems', 'Responsive UI', 'Performance Auditing', 'Accessibility (a11y)'],
+    title: 'Technical Consultation',
+    tag: 'Architecture & Advisory',
+    icon: Compass,
+    description:
+      'Hands-on engineering guidance for startups and teams looking to scope an MVP, pick the right stack, or fix performance and architecture bottlenecks.',
+    deliverables: [
+      'MVP scoping & tech stack selection',
+      'Database, API & system architecture reviews',
+      'Performance audits & bottleneck resolution',
+    ],
   },
 ];
