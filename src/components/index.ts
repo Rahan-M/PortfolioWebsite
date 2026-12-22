@@ -1,11 +1,16 @@
 export { default as Navbar } from './Navbar';
 export { default as HeroSection } from './HeroSection';
 export { default as ServicesSection } from './ServicesSection';
+export { default as ShowcaseSection } from './ShowcaseSection';
 export { default as ProjectsSection } from './ProjectsSection';
 export { default as SkillsSection } from './SkillsSection';
+export { default as ProcessSection } from './ProcessSection';
 export { default as AboutSection } from './AboutSection';
 export { default as ContactSection } from './ContactSection';
+export { EnquiryProvider, useEnquiry } from './EnquiryProvider';
 export { default as Footer } from './Footer';
 export { default as GhostFibers } from './GhostFibers';
+export { default as CircularCarousel, type CircularCarouselProps, type CircularCarouselItem } from './CircularCarousel';
+export { default as CardNav, type CardNavProps, type CardNavItem, type CardNavLink, type CardNavCta } from './CardNav';
 export { default as TargetCursor, type TargetCursorProps } from './TargetCursor';
 export { GithubIcon, LinkedinIcon } from './Icons';

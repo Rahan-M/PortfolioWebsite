@@ -1,8 +1,13 @@
+'use client';
+
 import React from 'react';
 import { ArrowRight, Check } from 'lucide-react';
 import { services } from '@/data/portfolio';
+import { useEnquiry } from '@/components/EnquiryProvider';
 
 export default function ServicesSection() {
+  const { openEnquiry } = useEnquiry();
+
   return (
     <section
       id="services"
@@ -63,13 +68,14 @@ export default function ServicesSection() {
                 </div>
 
                 <div className="mt-6 pt-2">
-                  <a
-                    href="#contact"
+                  <button
+                    type="button"
+                    onClick={() => openEnquiry(`Service: ${service.title}\n\n`)}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B132B] hover:text-[#5BC0BE] transition-colors"
                   >
                     Inquire about this service
                     <ArrowRight className="h-3.5 w-3.5" />
-                  </a>
+                  </button>
                 </div>
               </div>
             );

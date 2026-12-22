@@ -3,8 +3,11 @@
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import GhostFibers from '@/components/GhostFibers';
+import { useEnquiry } from '@/components/EnquiryProvider';
 
 export default function HeroSection() {
+  const { openEnquiry } = useEnquiry();
+
   return (
     <section className="relative min-h-[92vh] lg:flex items-center lg:justify-around overflow-hidden pt-12 lg:pb-20">
       {/* GhostFibers WebGL Canvas Background */}
@@ -53,19 +56,24 @@ export default function HeroSection() {
           </span>
         </h1>
 
-        <p className="mt-6 max-w-2xl text-lg text-[#1C2541] leading-relaxed font-normal lg:text-left">
-          I design and build fast, modern websites, custom landing pages, and full-stack web applications—backed by deep systems and AI engineering. Currently accepting freelance web development and technical consultation clients.
+        <p className="mt-5 max-w-2xl text-xl sm:text-2xl font-semibold tracking-tight text-[#0B132B] leading-snug lg:text-left">
+          I build websites and software that move your business forward.
+        </p>
+
+        <p className="mt-3 max-w-2xl text-base text-[#1C2541]/85 leading-relaxed font-normal lg:text-left">
+          From custom landing pages to full-stack web applications and applied AI—backed by deep systems engineering and open for freelance &amp; technical consultation.
         </p>
 
         {/* Action Buttons */}
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4 lg:justify-start">
-          <a
-            href="#contact"
+          <button
+            type="button"
+            onClick={() => openEnquiry()}
             className="inline-flex items-center gap-2 rounded-full bg-[#0B132B] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-[#0B132B]/15 transition hover:bg-[#5BC0BE] hover:text-[#0B132B] hover:shadow-lg hover:shadow-[#5BC0BE]/25"
           >
             Start a Project
             <ArrowRight className="h-4 w-4" />
-          </a>
+          </button>
           <a
             href="#services"
             className="inline-flex items-center gap-2 rounded-full border border-[#1C2541]/20 bg-[#FFFFFF]/90 px-6 py-3 text-sm font-semibold text-[#0B132B] shadow-2xs backdrop-blur-sm transition hover:border-[#5BC0BE] hover:text-[#5BC0BE] hover:bg-[#FFFFFF]"

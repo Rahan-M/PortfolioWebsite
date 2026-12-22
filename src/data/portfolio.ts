@@ -30,6 +30,13 @@ export interface ServiceItem {
   deliverables: string[];
 }
 
+export interface ShowcaseItem {
+  src: string;
+  alt: string;
+  title: string;
+  subtitle: string;
+}
+
 export interface SkillCategory {
   title: string;
   icon: LucideIcon;
@@ -163,5 +170,50 @@ export const services: ServiceItem[] = [
       'Database, API & system architecture reviews',
       'Performance audits & bottleneck resolution',
     ],
+  },
+];
+
+export const showcaseItems: ShowcaseItem[] = [
+  {
+    src: '/Carousel/Pasted%20image.png',
+    alt: 'TEDxNITC 2026 official website hero section',
+    title: 'TEDxNITC 2026',
+    subtitle: 'Event Landing Hero',
+  },
+  {
+    src: '/Carousel/gaming_conclave_desktop.jpeg',
+    alt: 'Tathva 25 Gaming Conclave GPC Nexus landing page',
+    title: "Tathva '25 — GPC Nexus",
+    subtitle: 'Gaming Conclave UI',
+  },
+  {
+    src: '/Carousel/Pasted%20image%20(3).png',
+    alt: 'CP-HUB admin dashboard for contest scheduling and leaderboards',
+    title: 'CP-HUB Portal',
+    subtitle: 'Admin & Leaderboard App',
+  },
+  {
+    src: '/Carousel/Pasted%20image%20(4).png',
+    alt: 'TEDxNITC 2026 event overview and gallery section',
+    title: 'TEDxNITC 2026',
+    subtitle: 'Overview & Gallery',
+  },
+  {
+    src: '/Carousel/Pasted%20image%20(2).png',
+    alt: 'Universal Link peer-to-peer WebRTC and sign language translation web interface',
+    title: 'Universal Link',
+    subtitle: 'WebRTC & Sign AI UI',
+  },
+  {
+    src: '/Carousel/event_card.jpeg',
+    alt: 'Tathva 25 workshop registration card UI for Sculpting Modeling',
+    title: "Tathva '25 — Event Card",
+    subtitle: 'Workshop Registration UI',
+  },
+  {
+    src: '/Carousel/Pasted%20image%20(5).png',
+    alt: 'TEDxNITC 2026 stacked interactive event schedule cards',
+    title: 'TEDxNITC 2026',
+    subtitle: 'Interactive Schedule',
   },
 ];

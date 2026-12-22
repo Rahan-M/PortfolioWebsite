@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import TargetCursor from "@/components/TargetCursor";
+import { EnquiryProvider } from "@/components/EnquiryProvider";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -30,13 +31,15 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground selection:bg-teal/25 selection:text-navy">
-        <TargetCursor
-          targetSelector="a, button, .cursor-target"
-          spinDuration={2}
-          hideDefaultCursor
-          parallaxOn
-        />
-        {children}
+        <EnquiryProvider>
+          <TargetCursor
+            targetSelector="a, button, .cursor-target"
+            spinDuration={2}
+            hideDefaultCursor
+            parallaxOn
+          />
+          {children}
+        </EnquiryProvider>
       </body>
     </html>
   );
